@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="DocRenewal">
+  <rect width="128" height="128" rx="28" fill="#0f172a"/>
+  <path d="M40 24h34l18 18v62a8 8 0 0 1-8 8H40a8 8 0 0 1-8-8V32a8 8 0 0 1 8-8z" fill="none" stroke="#60a5fa" stroke-width="6"/>
+  <path d="M74 24v16a6 6 0 0 0 6 6h16" fill="none" stroke="#60a5fa" stroke-width="6"/>
+  <path d="M50 78c6 10 22 10 28 0" fill="none" stroke="#38bdf8" stroke-width="6" stroke-linecap="round"/>
+  <path d="M78 70l4 10-10 2" fill="none" stroke="#38bdf8" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M78 70c-6-10-22-10-28 0" fill="none" stroke="#2563eb" stroke-width="6" stroke-linecap="round"/>
+  <path d="M50 78l-4-10 10-2" fill="none" stroke="#2563eb" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

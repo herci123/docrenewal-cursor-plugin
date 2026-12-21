@@ -1,0 +1,11 @@
+{
+  "name": "docrenewal",
+  "description": "Connect Cursor to DocRenewal to check expiring documents, renew dates, and add tracked contracts and reminders.",
+  "version": "1.0.0",
+  "author": {
+    "name": "DocRenewal",
+    "email": "support@docrenewal.com"
+  },
+  "license": "MIT",
+  "logo": "assets/logo.svg"
+}
