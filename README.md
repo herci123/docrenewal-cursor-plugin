@@ -1,5 +1,7 @@
 # DocRenewal Cursor plugin
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-herci123-docrenewal-cursor-plugin-c43bd695/badge.svg)](https://www.tensorblock.co/mcp/servers/github-herci123-docrenewal-cursor-plugin-c43bd695)
+
 Connect Cursor to [DocRenewal](https://docrenewal.com) so the agent can check expiring documents, renew dates, add tracked documents, and review reminders for the signed-in account.
 
 ## Setup
